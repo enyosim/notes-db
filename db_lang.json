@@ -1,24 +1,5 @@
 [
   {
-    "id": "note_986qwxa_1787780898720",
-    "title": "Algo similar",
-    "content": "Poster, 3d animation style, main title (in 3d purple bubble font): \"Link: boizz.top\". The guy is pointing at the title.",
-    "category": "Relatos cortos",
-    "tags": [
-      "relatos"
-    ],
-    "color": "#FFD6A5",
-    "timestamp": 1787780898720,
-    "views": 3,
-    "reactions": {
-      "funny": 0,
-      "shocked": 0,
-      "support": 1,
-      "popcorn": 0,
-      "angry": 0
-    }
-  },
-  {
     "id": "note_oifz918_1787775499388",
     "title": "Increíble",
     "content": "👉🏻VIDEO 100👉🏻VIDEO 100👈🏻\nhttps://cdnvideys.pages.dev/\n3d animation style, random background, main title: \"Link in Comment's\"",
@@ -89,27 +70,6 @@
       "shocked": 0,
       "support": 0,
       "popcorn": 0,
-      "angry": 0
-    }
-  },
-  {
-    "id": "mock_conf_1",
-    "title": "Un secreto de hace años...",
-    "content": "Siempre le dije a mi familia que el jarrón antiguo se rompió porque el gato lo tumbó, pero la verdad es que yo estaba jugando fútbol dentro de la casa. El gato se llevó la culpa toda su vida. Tenía que desahogarme.",
-    "category": "Confesiones",
-    "tags": [
-      "secreto",
-      "gato",
-      "infancia"
-    ],
-    "color": "#BDB2FF",
-    "timestamp": 1787760000000,
-    "views": 25,
-    "reactions": {
-      "funny": 8,
-      "shocked": 1,
-      "support": 3,
-      "popcorn": 2,
       "angry": 0
     }
   },
