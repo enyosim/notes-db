@@ -68,7 +68,7 @@
     "reactions": {
       "funny": 0,
       "shocked": 0,
-      "support": 0,
+      "support": 1,
       "popcorn": 0,
       "angry": 0
     }
