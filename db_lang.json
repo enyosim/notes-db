@@ -32,7 +32,7 @@
     ],
     "color": "#FFC6FF",
     "timestamp": 1787953328735,
-    "views": 36,
+    "views": 37,
     "reactions": {
       "funny": 1,
       "shocked": 3,
@@ -74,7 +74,7 @@
     ],
     "color": "#FFADAD",
     "timestamp": 1787953208735,
-    "views": 48,
+    "views": 49,
     "reactions": {
       "funny": 5,
       "shocked": 3,
@@ -179,7 +179,7 @@
     ],
     "color": "#9BF6FF",
     "timestamp": 1787952908735,
-    "views": 31,
+    "views": 32,
     "reactions": {
       "funny": 6,
       "shocked": 5,
@@ -200,7 +200,7 @@
     ],
     "color": "#67E2B5",
     "timestamp": 1787952848735,
-    "views": 33,
+    "views": 34,
     "reactions": {
       "funny": 2,
       "shocked": 1,
@@ -369,7 +369,7 @@
     ],
     "color": "#F26A8D",
     "timestamp": 1787952368735,
-    "views": 51,
+    "views": 52,
     "reactions": {
       "funny": 6,
       "shocked": 2,
@@ -390,7 +390,7 @@
     ],
     "color": "#9BF6FF",
     "timestamp": 1787952308735,
-    "views": 47,
+    "views": 48,
     "reactions": {
       "funny": 5,
       "shocked": 5,
@@ -495,7 +495,7 @@
     ],
     "color": "#FFADAD",
     "timestamp": 1787952008735,
-    "views": 36,
+    "views": 37,
     "reactions": {
       "funny": 4,
       "shocked": 1,
@@ -705,7 +705,7 @@
     ],
     "color": "#FFADAD",
     "timestamp": 1787951408735,
-    "views": 45,
+    "views": 46,
     "reactions": {
       "funny": 2,
       "shocked": 4,
@@ -1050,6 +1050,27 @@
       "shocked": 4,
       "support": 2,
       "popcorn": 2,
+      "angry": 3
+    }
+  },
+  {
+    "id": "note_denunciasannimas_3_h2kt",
+    "title": "Medialunas recalentadas",
+    "content": "La panadería de la esquina vende medialunas del día anterior recalentadas como si fueran recién horneadas. Si vas temprano, te comes las sobras secas del día anterior.",
+    "category": "Denuncias anónimas",
+    "tags": [
+      "panaderia",
+      "comida",
+      "engaño"
+    ],
+    "color": "#CAFFBF",
+    "timestamp": 1787949795002,
+    "views": 29,
+    "reactions": {
+      "funny": 3,
+      "shocked": 3,
+      "support": 9,
+      "popcorn": 4,
       "angry": 3
     }
   }
