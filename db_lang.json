@@ -1052,26 +1052,5 @@
       "popcorn": 2,
       "angry": 3
     }
-  },
-  {
-    "id": "note_denunciasannimas_3_h2kt",
-    "title": "Medialunas recalentadas",
-    "content": "La panadería de la esquina vende medialunas del día anterior recalentadas como si fueran recién horneadas. Si vas temprano, te comes las sobras secas del día anterior.",
-    "category": "Denuncias anónimas",
-    "tags": [
-      "panaderia",
-      "comida",
-      "engaño"
-    ],
-    "color": "#CAFFBF",
-    "timestamp": 1787949795002,
-    "views": 29,
-    "reactions": {
-      "funny": 3,
-      "shocked": 3,
-      "support": 9,
-      "popcorn": 4,
-      "angry": 3
-    }
   }
 ]
